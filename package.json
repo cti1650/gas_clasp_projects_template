@@ -31,11 +31,11 @@
     "@secretlint/secretlint-rule-preset-recommend": "^13.0.5",
     "@types/google-apps-script": "^2.0.8",
     "eslint": "^9.39.3",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-googleappsscript": "^1.0.5",
     "globals": "^17.1.0",
     "lint-staged": "^16.2.7",
-    "prettier": "^3.8.1",
+    "prettier": "^3.10.1",
     "secretlint": "^13.0.5",
     "simple-git-hooks": "^2.13.1"
   },
